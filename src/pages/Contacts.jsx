@@ -50,7 +50,7 @@ const Contacts = () => {
         </div>
         <div className="contact-item timezone">
           <AiOutlineClockCircle className="contact-icon" />
-          <span>Kharkiv, Ukraine - GMT+2 (EET)</span>
+          <span>Kharkiv, Ukraine · UTC+2 (EET) / UTC+3 (EEST)</span>
         </div>
       </div>
     </Element>

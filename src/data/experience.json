@@ -4,11 +4,16 @@
       "companyLink": "https://www.incode-group.com",
       "emblem": "incode_group_logo.jpg",
       "employmentType": "Full-time",
-      "location": "Kharkiv, Ukraine · Remote work",
+      "location": "Kharkiv, Ukraine · Remote",
       "positions": [
         {
-          "title": "Backend Node.Js Developer",
+          "title": "Back-End Developer",
           "startDate": "2024-03",
+          "endDate": "2025-11"
+        },
+        {
+          "title": "Full-Stack Developer",
+          "startDate": "2025-11",
           "endDate": "present"
         }
       ]
@@ -23,6 +28,11 @@
         {
           "title": "Assistant System Administrator",
           "startDate": "2021-11",
+          "endDate": "2022-09"
+        },
+        {
+          "title": "Mentor",
+          "startDate": "2022-09",
           "endDate": "present"
         }
       ]
@@ -32,10 +42,10 @@
       "companyLink": "https://www.cytric.io",
       "emblem": "cytric_logo.jpg",
       "employmentType": "Part-time",
-      "location": "Remote work",
+      "location": "Remote",
       "positions": [
         {
-          "title": "Backend Node.Js Developer",
+          "title": "Back-End Node.js Developer",
           "startDate": "2023-11",
           "endDate": "2024-04"
         }
